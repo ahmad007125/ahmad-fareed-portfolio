@@ -86,9 +86,17 @@ export default async function PortfolioDetailPage({ params }: PortfolioPageProps
                     <li key={role} className="text-foreground">{role}</li>
                   ))}
                 </ul>
-            <Button asChild className="w-max rounded-full">
-              <Link href={`${project.liveLink}`} target="blank">Visit Website</Link>
-            </Button>
+                {project.liveLink ? (
+                  <Button asChild className="w-max rounded-full">
+                    <Link href={project.liveLink} target="_blank" rel="noopener noreferrer">
+                      Visit Website
+                    </Link>
+                  </Button>
+                ) : (
+                  <Button asChild className="w-max rounded-full">
+                    <Link href="/contact">Request Similar Project</Link>
+                  </Button>
+                )}
               </div>
             </div>
           </div>

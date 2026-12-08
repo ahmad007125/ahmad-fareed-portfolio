@@ -47,9 +47,9 @@ const principles = [
 ]
 
 const toolkit = {
-  Design: ["Figma", "FigJam", "Framer", "Adobe CC", "Design tokens"],
-  Frontend: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Storybook"],
-  Collaboration: ["Notion", "Linear", "Miro", "Slack", "Maze"],
+  "Web & UI/UX": ["Figma", "Next.js", "React", "TypeScript", "Tailwind CSS"],
+  "Graphic & Print": ["Adobe Illustrator", "Adobe Photoshop", "InDesign", "Brand Guidelines", "CMYK Print"],
+  "Caricature & Art": ["Procreate", "Digital Painting", "Watercolor Brushes", "3D Character Art", "Flat Vectors"],
 }
 
 export default function AboutPage() {
@@ -60,32 +60,35 @@ export default function AboutPage() {
         <section className="grid gap-12 md:grid-cols-[1fr_360px] md:items-center">
           <div className="space-y-6">
             <p className="text-sm font-medium uppercase tracking-[0.1em] text-primary/80">Nice to meet you</p>
-            <h1 className="text-3xl font-semibold text-foreground md:text-4xl lg:text-5xl">
-              I help teams design, build, and scale product experiences that feel effortless to use.
+            <h1 className="text-3xl font-semibold text-foreground md:text-4xl lg:text-5xl text-balance">
+              Web Designer, Graphic Designer &amp; Digital Caricature Artist crafting digital products and visual stories.
             </h1>
             <p className="text-base text-muted-foreground md:text-lg">
-              Over the last five years I&apos;ve partnered with SaaS startups, ecommerce brands, and enterprise teams to launch high-impact product initiatives. From facilitating discovery workshops to implementing design systems and production-ready code, I thrive at the intersection of design clarity and technical craft.
+              Over the last four+ years I&apos;ve partnered with SaaS startups, marketing teams, and individual clients to deliver conversion-focused websites, cohesive brand identities, print collateral, and bespoke digital &amp; watercolor caricatures.
             </p>
             <div className="grid gap-4 sm:grid-cols-3">
               <div className="rounded-2xl border border-border/70 bg-card/50 p-4 space-y-1">
                 <p className="text-xs uppercase tracking-wide text-muted-foreground">Experience</p>
-                <p className="text-2xl font-semibold text-foreground">4+ years</p>
+                <p className="text-2xl font-semibold tabular-nums text-foreground">4+ years</p>
               </div>
               <div className="rounded-2xl border border-border/70 bg-card/50 p-4 space-y-1">
                 <p className="text-xs uppercase tracking-wide text-muted-foreground">Projects launched</p>
-                <p className="text-2xl font-semibold text-foreground">15+</p>
+                <p className="text-2xl font-semibold tabular-nums text-foreground">20+</p>
               </div>
               <div className="rounded-2xl border border-border/70 bg-card/50 p-4 space-y-1">
-                <p className="text-xs uppercase tracking-wide text-muted-foreground">Teams partnered</p>
-                <p className="text-2xl font-semibold text-foreground">10+</p>
+                <p className="text-xs uppercase tracking-wide text-muted-foreground">Core Disciplines</p>
+                <p className="text-2xl font-semibold tabular-nums text-foreground">3</p>
               </div>
             </div>
             <div className="flex flex-wrap gap-3">
               <Button asChild className="rounded-full px-6">
-                <Link href="/portfolio">View projects</Link>
+                <Link href="/portfolio">Explore My Work</Link>
               </Button>
               <Button asChild variant="outline" className="rounded-full px-6">
-                <Link href="/contact">Book a discovery call</Link>
+                <Link href="/services">View Services</Link>
+              </Button>
+              <Button asChild variant="outline" className="rounded-full px-6">
+                <Link href="/contact">Let&apos;s Work Together</Link>
               </Button>
             </div>
           </div>

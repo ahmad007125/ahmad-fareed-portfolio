@@ -13,9 +13,12 @@ export type ProjectCaseStudySection = {
   body: string
 }
 
+export type PortfolioCategory = "web" | "graphic" | "caricature"
+
 export type PortfolioProject = {
   slug: string
-  liveLink: string
+  category: PortfolioCategory
+  liveLink?: string
   title: string
   industry: string
   year: string
@@ -37,6 +40,7 @@ export type PortfolioProject = {
 export const portfolioProjects: PortfolioProject[] = [
   {
     slug: "landsy-real-estate-platform",
+    category: "web",
     liveLink: "https://www.figma.com/design/2mi1611BeLSD3S37H4fTtu/Real-Estate-Web-Design?node-id=0-1&t=6N5IJTV9w6bjpXkR-1",
     title: "Landsy Real Estate Platform",
     industry: "Real Estate",
@@ -92,6 +96,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "ionic-x",
+    category: "web",
     liveLink: "https://www.ionicx.io/",
     title: "IonicX",
     industry: "Architecture & Design",
@@ -152,6 +157,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "gyrate-digital",
+    category: "web",
     liveLink: "https://gyratedigital.com/",
     title: "Gyrate Digital",
     industry: "SaaS",
@@ -232,6 +238,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "lets-speak-up",
+    category: "web",
     liveLink: "https://www.figma.com/design/Uvkc1Go2aMTRRh3HClZbWK/Let-s-Speak-Up?node-id=0-1&t=dvOogocJojZC0Uvn-1",
     title: "Let's Speak Up",
     industry: "Educational",
@@ -311,6 +318,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "bank-tracker",
+    category: "web",
     liveLink: "https://banktracker.de/",
     title: "Bank Tracker Pro",
     industry: "FinTech",
@@ -389,6 +397,7 @@ export const portfolioProjects: PortfolioProject[] = [
   // ===============================9t5 projects===============================
   {
     slug: "work-in-aus",
+    category: "web",
     liveLink: "https://workinaus.com.au/",
     title: "Work in Aus",
     industry: "Jobs & Careers",
@@ -444,6 +453,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "migration-marketplace",
+    category: "web",
     liveLink: "https://migrationmarketplace.com.au/",
     title: "Migration Marketplace",
     industry: "Immigration",
@@ -523,6 +533,7 @@ export const portfolioProjects: PortfolioProject[] = [
   // ===============================Applicon Soft Projects===============================
   {
     slug: "pioneer-auction",
+    category: "web",
     liveLink: "https://pioneerauctions.ae/",
     title: "Pioneer Auction",
     industry: "Auctions & E-commerce",
@@ -602,6 +613,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "bundl-design",
+    category: "web",
     liveLink: "https://bundldesigns.com/",
     title: "Bundl Designs",
     industry: "Digital Design",
@@ -681,6 +693,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     slug: "applicon-tech",
+    category: "web",
     liveLink: "https://applicontech.com/",
     title: "Applicon Tech",
     industry: "IT Solutions",
@@ -756,5 +769,284 @@ export const portfolioProjects: PortfolioProject[] = [
 
     featured: false,
   },
+  // =============================== Graphic Design Showcase ===============================
+  {
+    slug: "aurora-brand-identity",
+    category: "graphic",
+    title: "Aurora Studio Brand Identity & Print Kit",
+    industry: "Brand Identity",
+    year: "2025",
+    summary:
+      "A refined brand identity system spanning custom logo design, embossed business cards, die-cut vinyl stickers, and color palette guidelines.",
+    excerpt:
+      "Crafted a cohesive luxury-minimalist visual identity built to translate effortlessly from digital touchpoints to tactile print stationery and packaging decals.",
+    thumbnail: "/images/graphic-brand-identity.jpg",
+    heroImage: "/images/graphic-brand-identity.jpg",
+    services: [
+      "Logo Design & Brand Identity",
+      "Business Card Design",
+      "Custom Sticker Design",
+    ],
+    techStack: ["Adobe Illustrator", "Adobe InDesign", "Adobe Photoshop", "Figma"],
+    role: ["Graphic Designer", "Brand Identity Designer"],
+    highlights: [
+      {
+        title: "Scalable Vector Logo System",
+        description:
+          "Developed primary wordmarks, monogram emblems, and clearspace rules tested across embossed foil stationery, web favicons, and die-cut stickers.",
+      },
+      {
+        title: "Press-Ready Print Collateral",
+        description:
+          "Delivered CMYK print mechanicals with precision bleed, Pantone swatch references, and kiss-cut sticker paths.",
+      },
+    ],
+    stats: [
+      { label: "Deliverables", value: "24+ Assets" },
+      { label: "Print Readiness", value: "300 DPI CMYK" },
+      { label: "Brand Consistency", value: "Unified" },
+    ],
+    challenge:
+      "The studio needed an unmistakable visual identity that felt refined on embossed stationery while remaining playful and recognizable on merchandise stickers.",
+    outcome:
+      "Delivered a complete brand identity kit with modular vector marks, double-sided business cards, swatch guides, and custom die-cut sticker packs.",
+    caseStudy: [
+      {
+        heading: "Logo Concept & Typographic Direction",
+        body:
+          "Explored geometric monogram marks paired with sculpted serif typography to strike a balance between editorial warmth and modern authority.",
+      },
+      {
+        heading: "Stationery & Sticker System",
+        body:
+          "Designed double-sided business cards, presentation folders, and die-cut vinyl stickers with consistent spacing, foil accent cues, and crisp print margins.",
+      },
+      {
+        heading: "Brand Guidelines Handoff",
+        body:
+          "Packaged vector SVG, EPS, PDF, and RGB/CMYK color swatch cards so future print and digital vendors can produce assets without drift.",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "ascent-campaign-collateral",
+    category: "graphic",
+    title: "Ascent Urban Campaign & Print Collateral",
+    industry: "Marketing & Print",
+    year: "2025",
+    summary:
+      "Multi-channel promotional graphics combining a roll-up trade banner, tri-fold brochure, and cohesive social media campaign cards.",
+    excerpt:
+      "Unified event, print, and social visual storytelling for an urban solutions launch using disciplined grid geometry and bold typographic hierarchy.",
+    thumbnail: "/images/graphic-print-marketing.jpg",
+    heroImage: "/images/graphic-print-marketing.jpg",
+    services: [
+      "Brochure Design",
+      "Banner Design",
+      "Marketing & Promotional Graphics",
+      "Social Media Graphics",
+    ],
+    techStack: ["Adobe Illustrator", "Adobe InDesign", "Adobe Photoshop"],
+    role: ["Graphic Designer"],
+    highlights: [
+      {
+        title: "Cohesive Multi-Format Grid",
+        description:
+          "Built a modular visual system that scales smoothly from a 2-meter roll-up exhibition banner down to square Instagram campaign cards.",
+      },
+      {
+        title: "Scannable Print Hierarchy",
+        description:
+          "Structured tri-fold brochure spreads with clear visual anchors, high-contrast callouts, and generous breathing room.",
+      },
+    ],
+    stats: [
+      { label: "Formats Delivered", value: "Print + Social" },
+      { label: "Campaign Templates", value: "18 Layouts" },
+      { label: "Turnaround", value: "10 Days" },
+    ],
+    challenge:
+      "Marketing materials across conferences and social channels looked fragmented, weakening campaign recall during a major product rollout.",
+    outcome:
+      "Created an integrated promotional suite—roll-up banners, tri-fold brochures, and social post templates—that elevated brand recognition across every touchpoint.",
+    caseStudy: [
+      {
+        heading: "Visual Direction & Messaging",
+        body:
+          "Established an architectural diagonal motif and high-contrast slate-and-violet palette to unify headline hierarchy across large and small formats.",
+      },
+      {
+        heading: "Print & Digital Production",
+        body:
+          "Prepared press-ready tri-fold layouts and large-format roll-up files alongside editable social graphics sized for LinkedIn and Instagram.",
+      },
+    ],
+    featured: false,
+  },
+  // =============================== Caricature & Digital Art Showcase ===============================
+  {
+    slug: "studio-3d-character-portraits",
+    category: "caricature",
+    title: "3D Stylized Creator Caricature Series",
+    industry: "3D & Digital Art",
+    year: "2025",
+    summary:
+      "Expressive 3D stylized caricature portraits crafted with sculpted proportions, warm studio lighting, and rich character storytelling props.",
+    excerpt:
+      "Designed custom 3D digital caricatures for creators, founders, and team spotlights—balancing recognizable likeness with charming exaggeration.",
+    thumbnail: "/images/caricature-3d-portrait.jpg",
+    heroImage: "/images/caricature-3d-portrait.jpg",
+    services: [
+      "3D Caricatures",
+      "Digital Caricatures",
+      "Custom Character Illustrations",
+    ],
+    techStack: ["Adobe Photoshop", "Procreate", "3D Sculpting & Render", "Illustrator"],
+    role: ["Digital Caricature Artist", "Character Illustrator"],
+    highlights: [
+      {
+        title: "Likeness-First Exaggeration",
+        description:
+          "Captured signature expressions, eyewear, hairstyle silhouettes, and workspace props so every portrait feels unmistakably personal.",
+      },
+      {
+        title: "Studio-Grade Lighting & Texture",
+        description:
+          "Rendered tactile matte textures, knitted fabric detail, and soft rim illumination suitable for large prints and digital avatars.",
+      },
+    ],
+    stats: [
+      { label: "Resolution", value: "4K Print-Ready" },
+      { label: "Revision Rounds", value: "Sketch → Final" },
+      { label: "Use Cases", value: "Avatars & Prints" },
+    ],
+    challenge:
+      "Clients wanted playful 3D character portraits for personal branding and gifts that still retained authentic facial likeness and warmth.",
+    outcome:
+      "Delivered high-resolution 3D caricature illustrations complete with personalized desk environments and props for web headers and framed prints.",
+    caseStudy: [
+      {
+        heading: "Reference Study & Feature Mapping",
+        body:
+          "Analyzed portrait photography to identify defining smile lines, brow expression, and personality cues before blocking character proportions.",
+      },
+      {
+        heading: "Sculpting, Painting & Final Polish",
+        body:
+          "Refined stylized 3D shading, wardrobe textures, and studio backdrop accents to create an engaging, ready-to-share digital portrait.",
+      },
+    ],
+    featured: true,
+  },
+  {
+    slug: "watercolor-portrait-commissions",
+    category: "caricature",
+    title: "Bespoke Watercolor Caricature Collection",
+    industry: "Illustration & Commissions",
+    year: "2025",
+    summary:
+      "Hand-crafted digital watercolor caricatures combining expressive ink linework with luminous pigment washes on textured cotton paper.",
+    excerpt:
+      "Personalized watercolor portrait artwork commissioned for milestone gifts, studio keepsakes, and editorial storytelling.",
+    thumbnail: "/images/caricature-watercolor-art.jpg",
+    heroImage: "/images/caricature-watercolor-art.jpg",
+    services: [
+      "Watercolor Caricatures",
+      "Personalized Portrait Artwork",
+      "Digital Caricatures",
+    ],
+    techStack: ["Procreate", "Adobe Photoshop", "Custom Watercolor Brushes"],
+    role: ["Digital Caricature Artist"],
+    highlights: [
+      {
+        title: "Authentic Traditional Feel",
+        description:
+          "Layered organic wet-on-wet pigment blooms with expressive ink contours and cold-press paper grain.",
+      },
+      {
+        title: "Tailored Storytelling Details",
+        description:
+          "Incorporated personal hobbies, custom mugs, scarves, and meaningful motifs into each bespoke commission.",
+      },
+    ],
+    stats: [
+      { label: "Print Format", value: "A3 / 300 DPI" },
+      { label: "Style", value: "Ink + Watercolor" },
+      { label: "Turnaround", value: "3–5 Days" },
+    ],
+    challenge:
+      "Digital portraits often look overly mechanical; clients sought the warmth and spontaneity of hand-painted watercolor with digital delivery speed.",
+    outcome:
+      "Produced vibrant watercolor caricatures ready for instant framing, greeting cards, and high-resolution digital sharing.",
+    caseStudy: [
+      {
+        heading: "Pencil Rough & Likeness Approval",
+        body:
+          "Started with loose gesture sketches to lock in playful caricature proportions and expression before committing ink lines.",
+      },
+      {
+        heading: "Watercolor Wash & Paper Finishing",
+        body:
+          "Built translucent pigment layers and subtle splatters harmonized with cold-press paper texture for a tactile gallery-ready finish.",
+      },
+    ],
+    featured: false,
+  },
+  {
+    slug: "maya-flat-character-sheet",
+    category: "caricature",
+    title: "Editorial Flat Portrait & Character System",
+    industry: "Character Design",
+    year: "2025",
+    summary:
+      "Clean geometric flat portrait illustrations and multi-expression character turnaround sheets built for brands, products, and avatars.",
+    excerpt:
+      "Developed crisp vector portrait illustrations and modular expression libraries ideal for onboarding flows, team bios, and editorial campaigns.",
+    thumbnail: "/images/caricature-flat-character.jpg",
+    heroImage: "/images/caricature-flat-character.jpg",
+    services: [
+      "Flat Portrait Illustrations",
+      "Custom Character Illustrations",
+      "Personalized Portrait Artwork",
+    ],
+    techStack: ["Adobe Illustrator", "Figma", "Procreate"],
+    role: ["Character Illustrator", "Graphic Designer"],
+    highlights: [
+      {
+        title: "Multi-Pose & Expression Library",
+        description:
+          "Created full-body poses, profile angles, and expressive reaction heads ready for UI states and storytelling.",
+      },
+      {
+        title: "Infinite Vector Scalability",
+        description:
+          "Delivered clean layered SVG and AI artwork synchronized with custom brand color palettes.",
+      },
+    ],
+    stats: [
+      { label: "Format", value: "Vector SVG + PNG" },
+      { label: "Expressions", value: "7+ States" },
+      { label: "Palette", value: "Brand-Matched" },
+    ],
+    challenge:
+      "Product and editorial teams needed human-centered character illustrations that stayed crisp from 32px avatars to full-page hero visuals.",
+    outcome:
+      "Delivered a cohesive flat portrait and expression sheet that elevated visual warmth across web, print, and social channels.",
+    caseStudy: [
+      {
+        heading: "Shape Language & Color Harmony",
+        body:
+          "Defined bold silhouette geometry, uniform stroke weights, and a curated palette of deep indigo, soft lilac, and warm ochre.",
+      },
+      {
+        heading: "Expression Sheet & Handoff",
+        body:
+          "Produced organized vector artboards covering smiling, thoughtful, excited, and full-body poses for seamless reuse.",
+      },
+    ],
+    featured: false,
+  },
 ]
+
 
