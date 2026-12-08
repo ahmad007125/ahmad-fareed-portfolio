@@ -57,6 +57,178 @@ export function Circle({ className }: { className?: string }) {
   )
 }
 
+/* ================= Next.js-Style Architectural Hero Backdrop ================= */
+export function NextJsHeroBackdrop({ className }: { className?: string }) {
+  return (
+    <div
+      aria-hidden="true"
+      className={cn("pointer-events-none absolute inset-0 overflow-hidden select-none", className)}
+    >
+      {/* Precision architectural grid masked softly at edges */}
+      <div
+        className="bg-arch-grid absolute inset-0 opacity-70 dark:opacity-45"
+        style={{
+          maskImage:
+            "radial-gradient(ellipse 80% 70% at 50% 35%, #000 35%, transparent 100%)",
+          WebkitMaskImage:
+            "radial-gradient(ellipse 80% 70% at 50% 35%, #000 35%, transparent 100%)",
+        }}
+      />
+
+      {/* Ambient radial light blooms */}
+      <div className="absolute -top-32 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-primary/14 blur-3xl dark:bg-primary/20" />
+      <div className="absolute top-1/3 -right-24 h-[340px] w-[340px] rounded-full bg-primary/10 blur-3xl dark:bg-primary/15" />
+
+      {/* Architectural SVG intersection nodes, orbital arcs & geometric rays */}
+      <svg
+        viewBox="0 0 1440 760"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        className="absolute inset-0 h-full w-full object-cover opacity-75 dark:opacity-65"
+        preserveAspectRatio="xMidYMid slice"
+      >
+        <defs>
+          <linearGradient id="af-arc-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="currentColor" stopOpacity="0" />
+            <stop offset="50%" stopColor="currentColor" stopOpacity="0.32" />
+            <stop offset="100%" stopColor="currentColor" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+
+        {/* Sweeping architectural orbital arcs */}
+        <circle
+          cx="1080"
+          cy="240"
+          r="320"
+          stroke="url(#af-arc-grad)"
+          strokeWidth="1"
+          className="text-primary"
+        />
+        <circle
+          cx="1080"
+          cy="240"
+          r="460"
+          stroke="url(#af-arc-grad)"
+          strokeWidth="1"
+          strokeDasharray="6 8"
+          className="text-primary"
+        />
+        <path
+          d="M-80 540 C 320 420, 640 660, 1520 340"
+          stroke="url(#af-arc-grad)"
+          strokeWidth="1.2"
+          className="text-primary"
+        />
+
+        {/* Subtle geometric isometric prism & floating wireframe squares */}
+        <g className="text-primary/25 dark:text-primary/35">
+          <polygon
+            points="1260,110 1310,138 1310,194 1260,222 1210,194 1210,138"
+            stroke="currentColor"
+            strokeWidth="1"
+            fill="none"
+          />
+          <line x1="1260" y1="110" x2="1260" y2="222" stroke="currentColor" strokeWidth="0.8" />
+          <line x1="1210" y1="138" x2="1260" y2="166" stroke="currentColor" strokeWidth="0.8" />
+          <line x1="1310" y1="138" x2="1260" y2="166" stroke="currentColor" strokeWidth="0.8" />
+        </g>
+
+        {/* Next.js-inspired crosshair (+) intersection markers */}
+        {[
+          [192, 128],
+          [448, 64],
+          [768, 192],
+          [960, 128],
+          [1280, 320],
+          [256, 448],
+          [640, 512],
+          [1088, 576],
+        ].map(([cx, cy]) => (
+          <g key={`${cx}-${cy}`} className="text-primary/45 dark:text-primary/55">
+            <line x1={cx - 6} y1={cy} x2={cx + 6} y2={cy} stroke="currentColor" strokeWidth="1.25" />
+            <line x1={cx} y1={cy - 6} x2={cx} y2={cy + 6} stroke="currentColor" strokeWidth="1.25" />
+          </g>
+        ))}
+      </svg>
+    </div>
+  )
+}
+
+/* ================= Section Ambient Shapes ================= */
+export function SectionAmbientShapes({
+  variant = "default",
+  className,
+}: {
+  variant?: "default" | "hero-light" | "rings"
+  className?: string
+}) {
+  return (
+    <div
+      aria-hidden="true"
+      className={cn("pointer-events-none absolute inset-0 overflow-hidden select-none", className)}
+    >
+      <div
+        className="bg-arch-grid absolute inset-0 opacity-35 dark:opacity-25"
+        style={{
+          maskImage:
+            "radial-gradient(ellipse 75% 65% at 50% 50%, #000 20%, transparent 100%)",
+          WebkitMaskImage:
+            "radial-gradient(ellipse 75% 65% at 50% 50%, #000 20%, transparent 100%)",
+        }}
+      />
+      {variant === "rings" ? (
+        <svg
+          viewBox="0 0 1200 600"
+          fill="none"
+          className="absolute inset-0 h-full w-full opacity-55 dark:opacity-45"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <circle
+            cx="140"
+            cy="120"
+            r="180"
+            stroke="currentColor"
+            strokeWidth="1"
+            strokeDasharray="4 6"
+            className="text-primary/25"
+          />
+          <circle
+            cx="1060"
+            cy="480"
+            r="220"
+            stroke="currentColor"
+            strokeWidth="1"
+            className="text-primary/20"
+          />
+          <path
+            d="M40 500 L180 360 M1020 140 L1140 20"
+            stroke="currentColor"
+            strokeWidth="1"
+            className="text-primary/20"
+          />
+        </svg>
+      ) : (
+        <>
+          <div className="absolute -left-24 top-12 h-72 w-72 rounded-full bg-primary/10 blur-3xl dark:bg-primary/15" />
+          <div className="absolute -right-24 bottom-12 h-72 w-72 rounded-full bg-primary/10 blur-3xl dark:bg-primary/15" />
+        </>
+      )}
+    </div>
+  )
+}
+
+/* ================= Architectural Corner Crosshairs ================= */
+export function CornerCrosshairs({ className }: { className?: string }) {
+  return (
+    <div aria-hidden="true" className={cn("pointer-events-none absolute inset-0 select-none", className)}>
+      <span className="absolute left-3 top-3 text-xs font-mono leading-none text-primary/45">+</span>
+      <span className="absolute right-3 top-3 text-xs font-mono leading-none text-primary/45">+</span>
+      <span className="absolute bottom-3 left-3 text-xs font-mono leading-none text-primary/45">+</span>
+      <span className="absolute bottom-3 right-3 text-xs font-mono leading-none text-primary/45">+</span>
+    </div>
+  )
+}
+
 /* ================= Web Design Custom Vector ================= */
 export function WebDesignIllustration({ className }: { className?: string }) {
   return (

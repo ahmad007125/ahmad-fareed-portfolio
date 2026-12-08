@@ -28,10 +28,10 @@ export default function Footer() {
               I partner with founders, teams, and individuals to craft digital products, visual branding, and personalized illustration artwork that leave a lasting impression.
             </p>
             <div className="flex flex-wrap gap-3">
-              <Button asChild className="rounded-full px-6">
+              <Button asChild className="rounded-full px-6 py-6">
                 <Link href="/contact">Let&apos;s Work Together</Link>
               </Button>
-              <Button asChild variant="outline" className="rounded-full px-6">
+              <Button asChild variant="outline" className="rounded-full px-6 py-6">
                 <Link href="/portfolio">Explore My Work</Link>
               </Button>
             </div>

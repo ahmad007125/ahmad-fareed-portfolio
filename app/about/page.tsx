@@ -81,13 +81,13 @@ export default function AboutPage() {
               </div>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Button asChild className="rounded-full px-6">
+              <Button asChild className="rounded-full px-6 py-6">
                 <Link href="/portfolio">Explore My Work</Link>
               </Button>
-              <Button asChild variant="outline" className="rounded-full px-6">
+              <Button asChild variant="outline" className="rounded-full px-6 py-6">
                 <Link href="/services">View Services</Link>
               </Button>
-              <Button asChild variant="outline" className="rounded-full px-6">
+              <Button asChild variant="outline" className="rounded-full px-6 py-6">
                 <Link href="/contact">Let&apos;s Work Together</Link>
               </Button>
             </div>
@@ -184,10 +184,10 @@ export default function AboutPage() {
             Whether you need a product discovery sprint, a design system refresh, or a partner to ship a new feature, I&apos;m here to help.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <Button asChild className="rounded-full px-6">
+            <Button asChild className="rounded-full px-6 py-6">
               <Link href="/contact">Tell me about your project</Link>
             </Button>
-            <Button asChild variant="outline" className="rounded-full px-6">
+            <Button asChild variant="outline" className="rounded-full px-6 py-6">
               <Link href="/portfolio">See recent work</Link>
             </Button>
           </div>

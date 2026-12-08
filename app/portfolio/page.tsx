@@ -2,6 +2,7 @@ import { Suspense } from "react"
 import Footer from "../components/Footer"
 import NavigationMenuDemo from "../components/Header"
 import PortfolioGallery from "../components/PortfolioGallery"
+import { SectionAmbientShapes } from "../components/Svgs"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import type { PortfolioCategory } from "../lib/portfolio"
@@ -21,7 +22,9 @@ export default async function PortfolioPage({ searchParams }: PortfolioPageProps
   return (
     <div className="bg-background w-full min-h-screen font-[family-name:var(--font-geist-sans)]">
       <NavigationMenuDemo />
-      <main className="container mx-auto flex flex-col gap-16 lg:px-12 sm:px-8 px-4 py-16 md:gap-20 md:py-20 lg:py-24">
+      <main className="relative overflow-hidden">
+        <SectionAmbientShapes variant="default" />
+        <div className="container relative z-10 mx-auto flex flex-col gap-16 lg:px-12 sm:px-8 px-4 py-16 md:gap-20 md:py-20 lg:py-24">
         <section className="flex flex-col gap-4 text-center">
           <p className="text-sm font-medium uppercase tracking-[0.1em] text-primary/80">
             Portfolio
@@ -47,15 +50,16 @@ export default async function PortfolioPage({ searchParams }: PortfolioPageProps
               I&apos;d love to walk you through relevant samples, discuss your goals, or craft a custom proposal for your next project.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <Button asChild className="rounded-full px-6">
+              <Button asChild className="rounded-full px-6 py-6">
                 <Link href="/contact">Let&apos;s Work Together</Link>
               </Button>
-              <Button asChild variant="outline" className="rounded-full px-6">
+              <Button asChild variant="outline" className="rounded-full px-6 py-6">
                 <Link href="/services">View Services</Link>
               </Button>
             </div>
           </div>
         </section>
+        </div>
       </main>
       <Footer />
     </div>

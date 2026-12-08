@@ -11,6 +11,7 @@ import Image from "next/image"
 import { portfolioProjects, type PortfolioCategory } from "./lib/portfolio"
 import Footer from "./components/Footer"
 import { cn } from "@/lib/utils"
+import { SectionAmbientShapes, CornerCrosshairs } from "./components/Svgs"
 
 const process = [
   {
@@ -58,8 +59,9 @@ export default function Home() {
       <HeroSection />
 
       {/* Services Showcase Section */}
-      <section className="bg-body/60 border-y border-border/50">
-        <div className="container mx-auto flex flex-col gap-10 lg:px-12 sm:px-8 px-4 py-16 md:gap-12 md:py-20 lg:py-24">
+      <section className="relative overflow-hidden bg-body/60 border-b border-border/50">
+        <SectionAmbientShapes variant="rings" />
+        <div className="container relative z-10 mx-auto flex flex-col gap-10 lg:px-12 sm:px-8 px-4 py-16 md:gap-12 md:py-20 lg:py-24">
           <div className="flex flex-col items-center text-center">
             <p className="text-sm font-medium uppercase tracking-[0.1em] text-primary/80">
               Creative Services
@@ -130,8 +132,9 @@ export default function Home() {
       </section>
 
       {/* Process Section */}
-      <section className="bg-body/60 border-y border-border/50">
-        <div className="container mx-auto flex flex-col gap-12 lg:px-12 sm:px-8 px-4 py-16 md:gap-16 md:py-20 lg:py-24">
+      <section className="relative overflow-hidden bg-body/60 border-y border-border/50">
+        <SectionAmbientShapes variant="default" />
+        <div className="container relative z-10 mx-auto flex flex-col gap-12 lg:px-12 sm:px-8 px-4 py-16 md:gap-16 md:py-20 lg:py-24">
           <div className="flex flex-col items-center text-center">
             <p className="text-sm font-medium uppercase tracking-[0.1em] text-primary/80">
               Process
@@ -147,8 +150,9 @@ export default function Home() {
             {process.map((step) => (
               <div
                 key={step.title}
-                className="flex flex-col gap-3 rounded-2xl border border-border/70 bg-card/60 p-6 text-left shadow-sm transition hover:border-primary/40 hover:shadow-md"
+                className="relative flex flex-col gap-3 rounded-2xl border border-border/70 bg-card/75 p-6 text-left shadow-sm backdrop-blur-sm transition hover:border-primary/40 hover:shadow-md"
               >
+                <CornerCrosshairs />
                 <span className="text-xs font-semibold uppercase tracking-widest text-primary tabular-nums">
                   {step.step}
                 </span>
@@ -161,8 +165,9 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="bg-gradient-to-r from-primary/10 via-primary/5 to-primary/10">
-        <div className="container mx-auto flex flex-col items-center gap-10 lg:px-12 sm:px-8 px-4 py-16 text-center md:flex-row md:items-center md:justify-between md:text-left lg:py-20">
+      <section className="relative overflow-hidden bg-gradient-to-r from-primary/10 via-primary/5 to-primary/10">
+        <SectionAmbientShapes variant="rings" />
+        <div className="container relative z-10 mx-auto flex flex-col items-center gap-10 lg:px-12 sm:px-8 px-4 py-16 text-center md:flex-row md:items-center md:justify-between md:text-left lg:py-20">
           <div className="flex flex-col gap-4 max-w-2xl">
             <p className="text-sm font-medium uppercase tracking-[0.1em] text-primary">
               About Ahmad
@@ -174,10 +179,10 @@ export default function Home() {
               I partner with founders, creative agencies, and individual clients to translate ideas into high-performing digital products, cohesive brand graphics, and expressive custom portrait art.
             </p>
             <div className="flex flex-wrap justify-center gap-3 pt-2 md:justify-start">
-              <Button asChild className="rounded-full px-6">
+              <Button asChild className="rounded-full px-6 py-6">
                 <Link href="/contact">Let&apos;s Work Together</Link>
               </Button>
-              <Button asChild variant="outline" className="rounded-full px-6">
+              <Button asChild variant="outline" className="rounded-full px-6 py-6">
                 <Link href="/about">More About Me</Link>
               </Button>
             </div>

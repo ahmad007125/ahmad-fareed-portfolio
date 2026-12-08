@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { SheetContent } from './MobileNavSheetContent'
 import Image from 'next/image'
 import { Button } from '@/components/ui/button'
+import ThemeToggle from './ThemeToggle'
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -16,7 +17,7 @@ export default function NavigationMenuDemo() {
   return (
     <header className="w-full sticky top-0 z-40 bg-body/85 backdrop-blur-md border-b border-border/70">
       <div className="container mx-auto">
-        <div className="flex items-center justify-between gap-8 py-3 md:py-4 lg:py-5 mx-auto lg:px-12 md:px-8 px-4 transition-all duration-300">
+        <div className="flex items-center justify-between gap-6 py-3 md:py-4 lg:py-5 mx-auto lg:px-12 md:px-8 px-4 transition-all duration-300">
           <Link href="/" className="text-xl font-bold text-primary whitespace-nowrap shrink-0" aria-label="Ahmad Fareed Home">
             <Image
               className="md:w-[50px] w-[40px] block dark:hidden"
@@ -36,7 +37,7 @@ export default function NavigationMenuDemo() {
             />
           </Link>
 
-          <nav className="hidden space-x-6 md:flex items-center" aria-label="Primary navigation">
+          <nav className="hidden md:flex items-center gap-6" aria-label="Primary navigation">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -46,20 +47,25 @@ export default function NavigationMenuDemo() {
                 {link.label}
               </Link>
             ))}
-            <Button asChild className="w-max rounded-full whitespace-nowrap shrink-0">
-              <Link href="/contact">Let&apos;s Work Together</Link>
-            </Button>
           </nav>
 
-          <div className="md:hidden cursor-pointer">
+          <div className="hidden md:flex items-center gap-3 shrink-0">
+            <ThemeToggle />
+            <Button asChild className="w-max rounded-full whitespace-nowrap shrink-0 p-6">
+              <Link href="/contact">Let&apos;s Work Together</Link>
+            </Button>
+          </div>
+
+          <div className="flex items-center gap-2 md:hidden">
+            <ThemeToggle />
             <Sheet>
               <SheetTrigger asChild>
                 <button
                   type="button"
                   aria-label="Open navigation menu"
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-foreground hover:bg-muted transition"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-foreground hover:bg-muted transition cursor-pointer"
                 >
-                  <Menu strokeWidth={1.5} size={28} />
+                  <Menu strokeWidth={1.5} size={26} />
                 </button>
               </SheetTrigger>
               <SheetContent side="left" className="w-[260px] bg-background z-50 [&>button]:hidden p-0">
@@ -86,7 +92,7 @@ export default function NavigationMenuDemo() {
                     <button
                       type="button"
                       aria-label="Close navigation menu"
-                      className="flex h-9 w-9 items-center justify-center rounded-lg hover:bg-muted"
+                      className="flex h-9 w-9 items-center justify-center rounded-lg hover:bg-muted cursor-pointer"
                     >
                       <X size={24} strokeWidth={1.5} />
                     </button>
@@ -103,11 +109,14 @@ export default function NavigationMenuDemo() {
                       </Link>
                     </SheetClose>
                   ))}
-                  <SheetClose asChild>
-                    <Button asChild className="w-max rounded-full mt-2">
-                      <Link href="/contact">Let&apos;s Work Together</Link>
-                    </Button>
-                  </SheetClose>
+                  <div className="pt-2 border-t border-border/60 flex flex-col gap-3">
+                    <ThemeToggle showLabel className="w-max" />
+                    <SheetClose asChild>
+                      <Button asChild className="w-max rounded-full">
+                        <Link href="/contact">Let&apos;s Work Together</Link>
+                      </Button>
+                    </SheetClose>
+                  </div>
                 </div>
               </SheetContent>
             </Sheet>

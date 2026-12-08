@@ -3,7 +3,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight, Monitor, Palette, Sparkles } from "lucide-react"
-import { SubtleDotPattern } from "./Svgs"
+import { NextJsHeroBackdrop, CornerCrosshairs } from "./Svgs"
 
 const highlights = [
   { label: "Projects Completed", value: "20+" },
@@ -37,8 +37,8 @@ const disciplineCards = [
 
 export default function HeroSection() {
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-b from-background via-background/95 to-body">
-      <SubtleDotPattern className="absolute left-6 top-8 h-36 w-36 opacity-35" />
+    <section className="relative w-full overflow-hidden border-b border-border/50 bg-gradient-to-b from-background via-background/95 to-body">
+      <NextJsHeroBackdrop />
 
       <div className="container relative z-10 mx-auto flex flex-col gap-12 lg:px-12 md:px-8 px-4 py-14 md:py-20 lg:py-24">
         <div className="flex flex-col items-center gap-10 md:flex-row md:gap-14 lg:gap-16">
@@ -62,7 +62,7 @@ export default function HeroSection() {
               </Link>
               <Link
                 href="/services"
-                className="inline-flex h-11 items-center justify-center rounded-full border border-border bg-card/60 px-6 text-sm font-medium text-foreground transition hover:border-primary/40 hover:text-primary whitespace-nowrap"
+                className="inline-flex h-11 items-center justify-center rounded-full border border-border bg-card/75 px-6 text-sm font-medium text-foreground backdrop-blur-sm transition hover:border-primary/40 hover:text-primary whitespace-nowrap"
               >
                 View Services
               </Link>
@@ -77,7 +77,7 @@ export default function HeroSection() {
               {highlights.map((item) => (
                 <div
                   key={item.label}
-                  className="rounded-2xl border border-border/60 bg-card/60 p-4 shadow-sm"
+                  className="relative rounded-2xl border border-border/60 bg-card/70 p-4 backdrop-blur-sm shadow-sm"
                 >
                   <dt className="text-xs uppercase tracking-wide text-muted-foreground">
                     {item.label}
@@ -91,8 +91,9 @@ export default function HeroSection() {
           </div>
 
           <div className="relative flex w-full flex-1 justify-center sm:justify-end">
-            <div className="relative aspect-[4/5] w-full max-w-full overflow-hidden rounded-3xl border border-primary/15 bg-gradient-to-br from-body via-background to-background shadow-2xl sm:max-w-[74%]">
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(99,102,241,0.14),transparent_55%)]" />
+            <div className="relative aspect-[4/5] w-full max-w-full overflow-hidden rounded-3xl border border-primary/20 bg-gradient-to-br from-body via-background to-background shadow-2xl sm:max-w-[74%]">
+              <CornerCrosshairs className="z-20" />
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(99,102,241,0.16),transparent_55%)]" />
               <Image
                 src="/ahmad-fareed.jpg"
                 alt="Ahmad Fareed — Web Designer, Graphic Designer and Digital Caricature Artist"
@@ -101,7 +102,7 @@ export default function HeroSection() {
                 priority
                 className="relative z-10 h-full w-full object-cover object-top"
               />
-              <div className="absolute bottom-4 left-4 right-4 z-20 rounded-2xl border border-border/40 bg-card/85 p-4 backdrop-blur-md shadow-sm">
+              <div className="absolute bottom-4 left-4 right-4 z-20 rounded-2xl border border-border/50 bg-card/85 p-4 backdrop-blur-md shadow-sm">
                 <p className="text-xs font-medium uppercase tracking-wide text-primary">
                   Creative Toolbox
                 </p>

@@ -177,10 +177,10 @@ export default async function PortfolioDetailPage({ params }: PortfolioPageProps
             I can walk you through design files, research insights, and implementation details tailored to your team&apos;s needs.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <Button asChild className="rounded-full px-6">
+            <Button asChild className="rounded-full px-6 py-6">
               <Link href="/contact">Book a walkthrough</Link>
             </Button>
-            <Button asChild variant="outline" className="rounded-full px-6">
+            <Button asChild variant="outline" className="rounded-full px-6 py-6">
               <Link href="/portfolio">Explore more projects</Link>
             </Button>
           </div>

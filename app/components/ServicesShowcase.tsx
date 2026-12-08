@@ -102,13 +102,13 @@ export default function ServicesShowcase({ mode = "tabs" }: ServicesShowcaseProp
           </div>
 
           <div className="flex flex-wrap gap-3 pt-1">
-            <Button asChild className="rounded-full px-6">
+            <Button asChild className="rounded-full px-6 py-6">
               <Link href={`/contact?service=${encodeURIComponent(category.name)}`}>
                 Let&apos;s Work Together
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
-            <Button asChild variant="outline" className="rounded-full px-6">
+            <Button asChild variant="outline" className="rounded-full px-6 py-6">
               <Link href={`/portfolio?category=${category.id}`}>Explore {category.shortName} Work</Link>
             </Button>
           </div>
@@ -171,7 +171,7 @@ export default function ServicesShowcase({ mode = "tabs" }: ServicesShowcaseProp
       <div
         role="tablist"
         aria-label="Creative service categories"
-        className="mx-auto flex w-full max-w-2xl flex-wrap items-center justify-center gap-2 rounded-2xl border border-border/70 bg-background/80 p-1.5 shadow-sm sm:flex-nowrap"
+        className="mx-auto flex w-full max-w-2xl flex-wrap items-center justify-center gap-2 rounded-full border border-border/70 bg-background/80 p-1.5 shadow-sm sm:flex-nowrap"
       >
         {serviceCategories.map((cat) => {
           const isActive = cat.id === activeId

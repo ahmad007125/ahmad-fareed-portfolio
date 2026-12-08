@@ -2,6 +2,7 @@ import Link from "next/link"
 import Footer from "../components/Footer"
 import NavigationMenuDemo from "../components/Header"
 import ServicesShowcase from "../components/ServicesShowcase"
+import { SectionAmbientShapes } from "../components/Svgs"
 import { Button } from "@/components/ui/button"
 
 const collaborationFormats = [
@@ -23,7 +24,9 @@ export default function ServicesPage() {
   return (
     <div className="bg-background w-full min-h-screen font-[family-name:var(--font-geist-sans)]">
       <NavigationMenuDemo />
-      <main className="container mx-auto flex flex-col gap-16 lg:px-12 sm:px-8 px-4 py-16 md:gap-20 md:py-20 lg:py-24">
+      <main className="relative overflow-hidden">
+        <SectionAmbientShapes variant="rings" />
+        <div className="container relative z-10 mx-auto flex flex-col gap-16 lg:px-12 sm:px-8 px-4 py-16 md:gap-20 md:py-20 lg:py-24">
         <section className="space-y-6 text-center md:space-y-7">
           <p className="text-sm font-medium uppercase tracking-[0.1em] text-primary/80">
             Services &amp; Capabilities
@@ -47,10 +50,10 @@ export default function ServicesPage() {
             ))}
           </div>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
-            <Button asChild className="rounded-full px-6">
+            <Button asChild className="rounded-full px-6 py-6">
               <Link href="/contact">Let&apos;s Work Together</Link>
             </Button>
-            <Button asChild variant="outline" className="rounded-full px-6">
+            <Button asChild variant="outline" className="rounded-full px-6 py-6">
               <Link href="/portfolio">Explore My Work</Link>
             </Button>
           </div>
@@ -68,14 +71,15 @@ export default function ServicesPage() {
             Combine website design with brand identity, marketing graphics, or custom character illustrations into one cohesive project scope.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <Button asChild className="rounded-full px-6">
+            <Button asChild className="rounded-full px-6 py-6">
               <Link href="/contact">Start a Conversation</Link>
             </Button>
-            <Button asChild variant="outline" className="rounded-full px-6">
+            <Button asChild variant="outline" className="rounded-full px-6 py-6">
               <Link href="/portfolio">Browse Portfolio</Link>
             </Button>
           </div>
         </section>
+        </div>
       </main>
       <Footer />
     </div>
