@@ -63,7 +63,7 @@ export default function NavigationMenuDemo() {
                 <button
                   type="button"
                   aria-label="Open navigation menu"
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-foreground hover:bg-muted transition cursor-pointer"
+                  className="inline-flex h-10 w-10 items-center justify-center text-foreground hover:bg-muted transition cursor-pointer rounded-full border border-border/80"
                 >
                   <Menu strokeWidth={1.5} size={26} />
                 </button>
@@ -110,7 +110,7 @@ export default function NavigationMenuDemo() {
                     </SheetClose>
                   ))}
                   <div className="pt-2 border-t border-border/60 flex flex-col gap-3">
-                    <ThemeToggle showLabel className="w-max" />
+                    {/* <ThemeToggle showLabel className="w-max" /> */}
                     <SheetClose asChild>
                       <Button asChild className="w-max rounded-full">
                         <Link href="/contact">Let&apos;s Work Together</Link>

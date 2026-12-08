@@ -32,7 +32,7 @@ export default function ThemeToggle({ className, showLabel = false }: ThemeToggl
       title={isDark ? "Switch to light mode" : "Switch to dark mode"}
       className={cn(
         "inline-flex items-center justify-center gap-2 rounded-full border border-border/80 bg-card/70 text-foreground shadow-xs transition duration-150 hover:border-primary/45 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring cursor-pointer whitespace-nowrap shrink-0",
-        showLabel ? "h-12 px-4 text-sm font-medium" : "h-12 w-12",
+        showLabel ? "md:h-12 h-auto md:py-0 py-2 px-4 text-sm font-medium" : "md:h-12 md:w-10 h-10 w-10",
         className
       )}
     >
